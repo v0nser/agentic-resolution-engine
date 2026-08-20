@@ -1,0 +1,6 @@
+{
+  "name": "Agentic Resolution Engine",
+  "description": "Production-grade AI customer support resolution engine with tool-calling, guardrails, semantic caching, trace observability, and automated evaluations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

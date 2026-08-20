@@ -1,0 +1,17 @@
+services:
+  resolution-engine:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: agentic-resolution-engine
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./reports:/app/reports
+      - ./knowledge_base:/app/knowledge_base
+    env_file:
+      - .env
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
