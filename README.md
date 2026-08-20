@@ -266,8 +266,3 @@ docker compose up -d
 2. **Semantic Cache Invalidation**: Caches are keyed to semantic query intent. Ensure database order status mutations clear any cached order lookups for the affected customer.
 3. **Model Fallback Logic**: Open-weight models occasionally emit markdown code blocks instead of native tool calls; our resilient dual-parser architecture guarantees graceful extraction.
 
----
-
-## 💼 Resume Highlight
-
-> "Built a production-grade customer resolution agent with tool calling, guardrails, semantic caching, and automated evaluations. Supported local Qwen and Llama models through Ollama, implemented PII redaction, prompt-injection defenses, SQLite-backed order tools, refund policy enforcement, and trace observability. Achieved deterministic offline testing with mock LLM providers and produced automated evaluation reports for reliability monitoring."
